@@ -1,8 +1,6 @@
 # Hub de Submissões · Repositório de materiais acadêmicos
 
-> Projeto em equipe no Laboratório de Educação Digital (LED) da Unimontes, onde atuo como bolsista de desenvolvimento.
->
-> Este repositório é a vitrine pública do projeto. O código-fonte pertence ao laboratório e fica em um repositório privado.
+> Projeto desenvolvido em equipe · este repositório é a vitrine pública da minha parte no trabalho. O código-fonte fica em um repositório privado.
 
 ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
